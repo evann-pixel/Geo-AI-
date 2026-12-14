@@ -2,6 +2,10 @@
 
 A simple, ChatGPT-style AI chat app for Android. Bring your own API key, or try the basic offline mode.
 
+## ⬇️ [Download the APK](https://github.com/evann-pixel/Geo-AI-/raw/main/download/GeoAI-1.0.1.apk)
+
+Android 5.0 or newer.
+
 <p>
   <img src="docs/home.png" width="260" alt="Geo AI welcome screen">
   <img src="docs/chat.png" width="260" alt="Geo AI chat in offline mode">
@@ -18,7 +22,7 @@ A simple, ChatGPT-style AI chat app for Android. Bring your own API key, or try 
 
 ## Install
 
-1. Download the latest APK from this repository's **Releases** page.
+1. Tap **Download the APK** near the top of this page.
 2. Open it on your phone (Android 5.0 or newer).
 3. Allow installs from that app when asked.
 
