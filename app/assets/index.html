@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file:; connect-src https:">
+<title>Geo AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="menuBtn" aria-label="Chats">☰</button>
+  <div class="brand"><strong>Geo AI</strong><span id="status"></span></div>
+  <button id="newBtn" aria-label="New chat">✚</button>
+  <button id="setBtn" aria-label="Settings">⚙</button>
+</header>
+
+<main id="messages"></main>
+
+<footer>
+  <textarea id="input" rows="1" placeholder="Message Geo AI"></textarea>
+  <button id="send" aria-label="Send">➤</button>
+</footer>
+
+<div id="shade" hidden></div>
+
+<aside id="drawer" hidden>
+  <h2>Your chats</h2>
+  <div id="chatList"></div>
+</aside>
+
+<section id="settings" hidden>
+  <h2>Settings</h2>
+  <label>AI service
+    <select id="provider">
+      <option value="offline">Offline (basic, no key)</option>
+      <option value="groq">Groq</option>
+      <option value="openrouter">OpenRouter</option>
+      <option value="gemini">Google Gemini</option>
+      <option value="custom">Custom (OpenAI-compatible)</option>
+    </select>
+  </label>
+  <div id="online">
+    <label id="urlRow">Server address<input id="url" type="url" placeholder="https://example.com/v1"></label>
+    <label>API key<input id="key" type="password" autocomplete="off" placeholder="Paste your own key"></label>
+    <button id="loadModels" class="wide">Load models</button>
+    <label>Model<input id="model" list="models" placeholder="Tap Load models"></label>
+    <datalist id="models"></datalist>
+    <select id="modelPick" hidden></select>
+    <p id="setMsg"></p>
+  </div>
+  <label>Personality<textarea id="persona" rows="5"></textarea></label>
+  <button id="save" class="wide primary">Save</button>
+</section>
+
+<script src="brain.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

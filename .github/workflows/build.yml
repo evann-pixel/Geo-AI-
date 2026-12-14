@@ -1,0 +1,13 @@
+name: Build APK
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y default-jdk-headless aapt apksigner zipalign dalvik-exchange android-sdk-platform-23
+      - run: ./build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GeoAI-apk
+          path: build/GeoAI.apk
